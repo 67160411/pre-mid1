@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+.calculator {
+  width: 300px;
+  border: 2px solid #333;
+  background: #fff;
+  padding: 10px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Display */
+#display {
+  border: 2px solid #333;
+  padding: 15px;
+  font-size: 28px;
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+/* Layout */
+.button-area {
+  display: flex;
+  gap: 12px;
+}
+
+/* Numbers (Grid) */
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  flex: 3;
+}
+
+.numbers button {
+  background: #e0e0e0;
+}
+
+/* Operators (Flexbox) */
+.operators {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.operator {
+  background: #2196f3;
+  color: white;
+}
+
+.equals {
+  background: #4caf50;
+  color: white;
+}
+
+.clear {
+  background: #f44336;
+  color: white;
+}
+
+/* Buttons */
+button {
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* History */
+.history {
+  margin-top: 10px;
+  border-top: 1px solid #ccc;
+  max-height: 120px;
+  overflow-y: auto;
+}
+
+.history h3 {
+  margin: 5px 0;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .calculator {
+    width: 100%;
+  }
+}
